@@ -4,3 +4,5 @@ Welcome to the WebDev wiki!
 
 Free line icons download
 https://linearicons.com/free
+
+cname ip in the file : 50.63.202.36
